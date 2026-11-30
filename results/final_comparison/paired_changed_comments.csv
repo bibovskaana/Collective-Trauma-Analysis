@@ -1,0 +1,153 @@
+﻿model,comparison,from_condition,to_condition,comment_id,human_label,prediction_before,prediction_after,outcome
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxGjAHSYjwsrfibalV4AaABAg.9d--pOFvk829d6qW4ujrxM,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgzkSbpZunEZgPqmsT14AaABAg,negative,positive,negative,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxLj8y5nr9ENnFDTF14AaABAg,negative,positive,negative,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,Ugzt4LeY-0H_l-ZxUWp4AaABAg,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxDlWSa81T1PS96RFp4AaABAg,neutral,positive,neutral,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwR7zQ50t6vdSGhdIJ4AaABAg,negative,positive,negative,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,Ugw0rV7Sx271jjvydTx4AaABAg.AIYVX3nbq9SAIwsh7Ty1AL,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgzXfrZeZBgdi5KvkCh4AaABAg.9QP5GWDPeFX9QQKmoBAeEI,negative,neutral,negative,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxcSYHHzDhxKCPOFUN4AaABAg,neutral,positive,neutral,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgzqUSAExq2ZjKitwet4AaABAg,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,neutral,positive,neutral,improved
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwexHKoBKd9YyturtJ4AaABAg.9cuf_QzcivV9cuo47uyMPO,negative,neutral,positive,wrong_to_wrong
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwZEyXPStYTOb9Fo4R4AaABAg.9d-3RJRezPc9d-9pCGk_yI,neutral,neutral,positive,worsened
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgzYXL9mNmZb5RuJW1t4AaABAg.8hTnvJC9ogN8pJSmjsZ3BH,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxLK9SJgZezR-DmZDJ4AaABAg.AEWwjiPbxxRAKH6aWkid4l,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugx4VvM02cCXFqdAb5N4AaABAg.9enjMHFw9v-9x7G4ldZtla,neutral,neutral,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgzqOba7ne2ToRakPa54AaABAg,positive,positive,neutral,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgxQqvdVW7IuVJyOhg14AaABAg.A3nqVsQE636A3pzf5LvLPY,positive,negative,neutral,wrong_to_wrong
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgxAGJagh1cKHv_WnaN4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugy57w1LdoGejcFClwJ4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugz5-1bjycjjj_SOMDB4AaABAg,neutral,neutral,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgzTjbReQFgn8KsCHxJ4AaABAg.9mBAHNXseOp9wDr5XAQNsE,negative,negative,neutral,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugw0rV7Sx271jjvydTx4AaABAg.AIYVX3nbq9SAIwsh7Ty1AL,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugyr3XjunhQ3oT4VNlN4AaABAg.AIZ4Q1VwTF3AIkvmBOWb5Z,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugy2PUEBWO2ZZtRYvhF4AaABAg,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugw0CaT-p7fqbe5Uccl4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgxLK9SJgZezR-DmZDJ4AaABAg.AEWwjiPbxxRAKH6aWkid4l,positive,positive,negative,worsened
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgxNp30NcY3Blya_PFt4AaABAg.9d5hsNcQ3nk9d7-aBP7KYu,negative,positive,negative,improved
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,Ugydit5UYfNMQ0TEcmF4AaABAg.9d-J2xlQMkJ9d-QNfWlwpn,negative,neutral,negative,improved
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,UgwIEvFrbUyeDNGtWC14AaABAg.ANDUo9Gg7-6ANG7cyiuAct,negative,positive,neutral,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,Ugx4VvM02cCXFqdAb5N4AaABAg.9enjMHFw9v-9x7G4ldZtla,neutral,positive,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxGjAHSYjwsrfibalV4AaABAg.9d--pOFvk829d6qW4ujrxM,positive,positive,negative,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxQqvdVW7IuVJyOhg14AaABAg.A3nqVsQE636A3pzf5LvLPY,positive,neutral,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgzkSbpZunEZgPqmsT14AaABAg,negative,positive,negative,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxLj8y5nr9ENnFDTF14AaABAg,negative,positive,negative,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,Ugz5-1bjycjjj_SOMDB4AaABAg,neutral,negative,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgzISSicW5Ej6eBuZS94AaABAg,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgzXfrZeZBgdi5KvkCh4AaABAg.9QP5GWDPeFX9QQKmoBAeEI,negative,neutral,negative,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,Ugw10oWcFZOi1JywEiR4AaABAg,neutral,negative,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,Ugy2PUEBWO2ZZtRYvhF4AaABAg,neutral,negative,positive,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgybIm-eCOeeaozfFRh4AaABAg.9oPabL4d22s9oTPUDnDvEc,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxVaB0jQoE0ntR_9cd4AaABAg.9ccMqKAguyN9ccSWpdY6oh,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cfBW2_AJao,neutral,negative,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxcSYHHzDhxKCPOFUN4AaABAg,neutral,positive,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgzqUSAExq2ZjKitwet4AaABAg,positive,positive,negative,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nBW40-QD18,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgwexHKoBKd9YyturtJ4AaABAg.9cuf_QzcivV9cuo47uyMPO,negative,neutral,positive,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgwZEyXPStYTOb9Fo4R4AaABAg.9d-3RJRezPc9d-9pCGk_yI,neutral,neutral,negative,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgzYXL9mNmZb5RuJW1t4AaABAg.8hTnvJC9ogN8pJSmjsZ3BH,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgziXvE8wV8M40wC6xF4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgxNp30NcY3Blya_PFt4AaABAg.9d5hsNcQ3nk9d7-aBP7KYu,negative,negative,positive,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,UgwIEvFrbUyeDNGtWC14AaABAg.ANDUo9Gg7-6ANG7cyiuAct,negative,negative,positive,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugx4VvM02cCXFqdAb5N4AaABAg.9enjMHFw9v-9x7G4ldZtla,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgzqOba7ne2ToRakPa54AaABAg,positive,positive,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxAGJagh1cKHv_WnaN4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugy57w1LdoGejcFClwJ4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugzt4LeY-0H_l-ZxUWp4AaABAg,positive,negative,positive,improved
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxDlWSa81T1PS96RFp4AaABAg,neutral,neutral,positive,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwR7zQ50t6vdSGhdIJ4AaABAg,negative,negative,positive,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgzTjbReQFgn8KsCHxJ4AaABAg.9mBAHNXseOp9wDr5XAQNsE,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgzISSicW5Ej6eBuZS94AaABAg,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugw10oWcFZOi1JywEiR4AaABAg,neutral,negative,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugyr3XjunhQ3oT4VNlN4AaABAg.AIZ4Q1VwTF3AIkvmBOWb5Z,positive,positive,negative,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgybIm-eCOeeaozfFRh4AaABAg.9oPabL4d22s9oTPUDnDvEc,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxVaB0jQoE0ntR_9cd4AaABAg.9ccMqKAguyN9ccSWpdY6oh,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cfBW2_AJao,neutral,negative,neutral,improved
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nBW40-QD18,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugw0CaT-p7fqbe5Uccl4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,neutral,neutral,negative,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwZEyXPStYTOb9Fo4R4AaABAg.9d-3RJRezPc9d-9pCGk_yI,neutral,positive,negative,wrong_to_wrong
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgziXvE8wV8M40wC6xF4AaABAg,negative,negative,neutral,worsened
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugydit5UYfNMQ0TEcmF4AaABAg.9d-J2xlQMkJ9d-QNfWlwpn,negative,neutral,negative,improved
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwIEvFrbUyeDNGtWC14AaABAg.ANDUo9Gg7-6ANG7cyiuAct,negative,negative,neutral,worsened
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,Ugz93kJY0mqE9RBU-v54AaABAg,positive,negative,positive,improved
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwlM1WlpmXTFwevJM94AaABAg.9cuHTM90QFQ9rDyjKBaEj8,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwVWxCy8Ac3zFgIlTp4AaABAg.AJkvokmckbaAJmSwHjcU2S,neutral,positive,negative,wrong_to_wrong
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgzGCYWNYC3LX7goss14AaABAg,positive,positive,negative,worsened
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,Ugz_jEdrZqFpETNfZM94AaABAg.9czyqc_7vVB9d0tcv2pw2B,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxLj8y5nr9ENnFDTF14AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwR7zQ50t6vdSGhdIJ4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,Ugz2TbMAmNhpBK8bXsV4AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgyCEjzkQyzSeUxf6ch4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwqYBSX_ATp0qMOngN4AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwZEyXPStYTOb9Fo4R4AaABAg.9d-3RJRezPc9d-9pCGk_yI,neutral,neutral,positive,worsened
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgziXvE8wV8M40wC6xF4AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgxNp30NcY3Blya_PFt4AaABAg.9d5hsNcQ3nk9d7-aBP7KYu,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,UgwcOgaucngnFQDtPSl4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgwlM1WlpmXTFwevJM94AaABAg.9cuHTM90QFQ9rDyjKBaEj8,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgxRxsN_jua_0O7B9uF4AaABAg.8dGKPG-TtHE8dO0Mm_PSm4,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgyhIjZiybeeByEdU514AaABAg.9czuaWQiV0J9d0R5b06Kum,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgzP-VEwFFHkn47VJ2l4AaABAg.ADEL0qLfqP2ADGcav1Lt-r,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgxxX7MYgDVp7pCJOOp4AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,Ugz5-1bjycjjj_SOMDB4AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,neutral,positive,neutral,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgyH7h69pxdFGdz4_Hh4AaABAg.9GzULB_8tyB9HD_3hyfWIu,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgybIm-eCOeeaozfFRh4AaABAg.9oPabL4d22s9oTPUDnDvEc,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgxVaB0jQoE0ntR_9cd4AaABAg.9ccMqKAguyN9ccSWpdY6oh,negative,positive,neutral,wrong_to_wrong
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cfBW2_AJao,neutral,negative,neutral,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgzqUSAExq2ZjKitwet4AaABAg,positive,positive,negative,worsened
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,Ugzfa9EAWICdQJT-itB4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,Ugwa-NXnKOZrg-zz_LN4AaABAg.9QScJfhmjFT9QXdbK32UmW,neutral,positive,neutral,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cjghmJr0X7,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgyYYUPR05aapEluRbB4AaABAg.9cel6kLwDMD9cev9VUWo4j,negative,positive,negative,improved
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,UgwcOgaucngnFQDtPSl4AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,Ugz93kJY0mqE9RBU-v54AaABAg,positive,negative,positive,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,Ugx7qfXZkBcEjV8RzNN4AaABAg.9ZkSYfP-_Y59b7x57ShlQ5,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwVWxCy8Ac3zFgIlTp4AaABAg.AJkvokmckbaAJmSwHjcU2S,neutral,positive,negative,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgyhIjZiybeeByEdU514AaABAg.9czuaWQiV0J9d0R5b06Kum,neutral,positive,negative,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgzGCYWNYC3LX7goss14AaABAg,positive,positive,negative,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgzP-VEwFFHkn47VJ2l4AaABAg.ADEL0qLfqP2ADGcav1Lt-r,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgxxX7MYgDVp7pCJOOp4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nB5gPCfAiA,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgxBVdKWECiTe8sFX354AaABAg.9Ue7vdUHZBc9Ueyfox3Cv8,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgyH7h69pxdFGdz4_Hh4AaABAg.9GzULB_8tyB9HD_3hyfWIu,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgxVaB0jQoE0ntR_9cd4AaABAg.9ccMqKAguyN9ccSWpdY6oh,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,Ugy_6ilk88pR3sH3J8F4AaABAg.9czrI0Ehpm29dfCOuQI_3Q,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwOkv90EKJQ1jkMoaB4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwIEqNoKPxE_vBHwM94AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgyCEjzkQyzSeUxf6ch4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cjghmJr0X7,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwlfzfqnN4QnjZ---N4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwZEyXPStYTOb9Fo4R4AaABAg.9d-3RJRezPc9d-9pCGk_yI,neutral,neutral,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgziXvE8wV8M40wC6xF4AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,Ugydit5UYfNMQ0TEcmF4AaABAg.9d-J2xlQMkJ9d-QNfWlwpn,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,UgwcOgaucngnFQDtPSl4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugx7qfXZkBcEjV8RzNN4AaABAg.9ZkSYfP-_Y59b7x57ShlQ5,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxRxsN_jua_0O7B9uF4AaABAg.8dGKPG-TtHE8dO0Mm_PSm4,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugz_jEdrZqFpETNfZM94AaABAg.9czyqc_7vVB9d0tcv2pw2B,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxLj8y5nr9ENnFDTF14AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nB5gPCfAiA,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugz5-1bjycjjj_SOMDB4AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwR7zQ50t6vdSGhdIJ4AaABAg,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxBVdKWECiTe8sFX354AaABAg.9Ue7vdUHZBc9Ueyfox3Cv8,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugz2TbMAmNhpBK8bXsV4AaABAg,neutral,positive,negative,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,neutral,negative,neutral,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgybIm-eCOeeaozfFRh4AaABAg.9oPabL4d22s9oTPUDnDvEc,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxVaB0jQoE0ntR_9cd4AaABAg.9ccMqKAguyN9ccSWpdY6oh,negative,negative,neutral,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugy_6ilk88pR3sH3J8F4AaABAg.9czrI0Ehpm29dfCOuQI_3Q,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwOkv90EKJQ1jkMoaB4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgyH0sWlPIB7uQFlTJ54AaABAg.9cf4V5zti3f9cfBW2_AJao,neutral,negative,neutral,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgzqUSAExq2ZjKitwet4AaABAg,positive,positive,negative,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugzfa9EAWICdQJT-itB4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugwa-NXnKOZrg-zz_LN4AaABAg.9QScJfhmjFT9QXdbK32UmW,neutral,positive,neutral,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwIEqNoKPxE_vBHwM94AaABAg,neutral,negative,positive,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwqYBSX_ATp0qMOngN4AaABAg,neutral,positive,negative,wrong_to_wrong
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwlfzfqnN4QnjZ---N4AaABAg,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgyYYUPR05aapEluRbB4AaABAg.9cel6kLwDMD9cev9VUWo4j,negative,positive,negative,improved
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgxNp30NcY3Blya_PFt4AaABAg.9d5hsNcQ3nk9d7-aBP7KYu,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,Ugydit5UYfNMQ0TEcmF4AaABAg.9d-J2xlQMkJ9d-QNfWlwpn,negative,negative,positive,worsened
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,UgwcOgaucngnFQDtPSl4AaABAg,negative,positive,negative,improved

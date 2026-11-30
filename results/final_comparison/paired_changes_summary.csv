@@ -1,0 +1,9 @@
+﻿model,comparison,from_condition,to_condition,changed_predictions,improved,worsened,wrong_to_wrong
+Llama 3.1 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,15,7,6,2
+Llama 3.1 8B,prompt_change,latin/guide,latin/system_prompt,16,2,10,4
+Llama 3.1 8B,writing_system_change,cyrillic/guide,latin/guide,22,8,9,5
+Llama 3.1 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,21,4,14,3
+Domestic-yak 8B,prompt_change,cyrillic/guide,cyrillic/system_prompt,14,5,5,4
+Domestic-yak 8B,prompt_change,latin/guide,latin/system_prompt,17,9,4,4
+Domestic-yak 8B,writing_system_change,cyrillic/guide,latin/guide,22,6,12,4
+Domestic-yak 8B,writing_system_change,cyrillic/system_prompt,latin/system_prompt,25,10,11,4

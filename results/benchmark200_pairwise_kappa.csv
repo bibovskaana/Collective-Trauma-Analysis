@@ -1,0 +1,7 @@
+﻿representation,model_a,model_b,agreements,agreement_rate,cohens_kappa
+processed,llama,gemma,172,0.86,0.624
+processed,llama,domestic_yak,160,0.8,0.5354
+processed,gemma,domestic_yak,147,0.735,0.4122
+original,llama,gemma,175,0.875,0.6847
+original,llama,domestic_yak,153,0.765,0.4864
+original,gemma,domestic_yak,148,0.74,0.4544

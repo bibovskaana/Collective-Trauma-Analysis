@@ -1,0 +1,9 @@
+﻿model,comparison,from,to,accuracy_change_pp,macro_f1_change,kappa_change
+Llama 3.1 8B,cyrillic_to_latin,cyrillic / guide,latin / guide,-0.5000000000000004,0.03407894627514407,-0.007988290884110794
+Llama 3.1 8B,cyrillic_to_latin,cyrillic / system_prompt,latin / system_prompt,-5.000000000000004,-0.03307986642887828,-0.08758257150258675
+Domestic-yak 8B,cyrillic_to_latin,cyrillic / guide,latin / guide,-3.0000000000000027,-0.03704092252333441,-0.045122888669045125
+Domestic-yak 8B,cyrillic_to_latin,cyrillic / system_prompt,latin / system_prompt,-0.5000000000000004,0.039097404284401505,-0.0004506923741417479
+Gemma 4 E4B,cyrillic_to_latin,cyrillic / guide,latin / guide,-3.0000000000000027,-0.048528413290650496,-0.05753884329601605
+Gemma 4 E4B,cyrillic_to_latin,cyrillic / system_prompt,latin / system_prompt,-7.000000000000006,-0.06551446802061212,-0.12065763837268678
+MKLLM-7B-Instruct,cyrillic_to_latin,cyrillic / guide,latin / guide,-1.0000000000000009,0.012903800437451984,-0.021424822269518307
+MKLLM-7B-Instruct,cyrillic_to_latin,cyrillic / system_prompt,latin / system_prompt,-1.9999999999999907,-0.03434281858612992,-0.05181659100486388

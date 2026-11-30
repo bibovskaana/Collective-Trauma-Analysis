@@ -1,0 +1,20 @@
+﻿sample_id,comment_id,original_text,processed_text,human_label,original_prediction,processed_prediction,outcome,transformation_type,notes
+B075,Ugz2TbMAmNhpBK8bXsV4AaABAg,Gospodine Cipras  nie sme bile od sekogaš Makedonci ! Egejska Makedonija vas vi a podarija,Господине Ципрас ние сме биле од секогаш Македонци ! Егејска Македонија вас ви а подарија,neutral,negative,positive,incorrect_to_incorrect,,
+B071,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9cxXvYkyqrH,@michaelcomeback Такви значи са сите преродбеници на северняците?,<УСЕР> Такви значи са сите преродбеници на севернјаците?,neutral,positive,negative,incorrect_to_incorrect,,
+C049,UgwIEqNoKPxE_vBHwM94AaABAg,Imeto na Makedonija go ima vo Bilibjata toa mozete da go smenete neee bidejki e božja država I za toa na site I smeta ama ako Bog gleda neka sude on,Името на Македонија го има во Билибјата тоа мозете да го сменете неее бидејки е божја држава И за тоа на сите И смета ама ако Бог гледа нека суде он,neutral,positive,negative,incorrect_to_incorrect,,
+B019,UgxGjAHSYjwsrfibalV4AaABAg.9d--pOFvk829d6qW4ujrxM,Za Bugarite site prava na malcinstvata spored EU.Koj ne saka nadvor od RM.TOA E PRAVATA MAKEDONIJA.=VARDARSKA+EGEJSKA+PIRINSKA  .Bugarskite tatari  nadvor od Makedonskite prostori.DA ZIVEE MAKEDONIJA.,За Бугарите сите права на малцинствата според ЕУ.Кој не сака надвор од РМ.ТОА Е ПРАВАТА МАКЕДОНИЈА.=ВАРДАРСКА+ЕГЕЈСКА+ПИРИНСКА .Бугарските татари надвор од Македонските простори.ДА ЗИВЕЕ МАКЕДОНИЈА.,positive,positive,negative,correct_to_incorrect,,
+B049,UgxLj8y5nr9ENnFDTF14AaABAg,Imeto Makedonija nazad,Името Македонија назад,negative,positive,negative,incorrect_to_correct,,
+B060,Ugz5-1bjycjjj_SOMDB4AaABAg,a dali graganite se malcinstvo ?,а дали граганите се малцинство ?,neutral,positive,negative,incorrect_to_incorrect,,
+C058,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,@filippetrovski slusaj ubavo,<УСЕР> слусај убаво,neutral,neutral,positive,correct_to_incorrect,,
+B012,UgwNt4Y1eQWhjrGFhKd4AaABAg.9lMbQR-FTd69rrNpsGgQdn,tatar@.    jadi  i  z'uto  i  glisti.  y  Crno more.,татар@. јади и з'уто и глисти. ј Црно море.,negative,positive,negative,incorrect_to_correct,,
+C051,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nBW40-QD18,"@ГоцеДелчевеБългарин tigiebam pretzite
+Mongolite",<УСЕР> тигиебам претзите Монголите,negative,negative,positive,correct_to_incorrect,,
+C071,UgwlfzfqnN4QnjZ---N4AaABAg,"Kazi ti od koj narod dobi da bidesh pr ,vlade  odi na izbori ako te gllasaat    bidi premier","Кази ти од кој народ доби да бидеш пр ,владе оди на избори ако те глласаат биди премиер",negative,positive,negative,incorrect_to_correct,,
+B013,Ugx4VvM02cCXFqdAb5N4AaABAg.9enjMHFw9v-9x7G4ldZtla,"GRIGOR    RODEN   1830   vo   Ohrid   --   MAKEDONIJA.
+
+GRIGOR   PRLIC'EV    E   MAKEDONEC.",ГРИГОР РОДЕН 1830 во Охрид -- МАКЕДОНИЈА. ГРИГОР ПРЛИЦ'ЕВ Е МАКЕДОНЕЦ.,neutral,neutral,positive,correct_to_incorrect,,
+B050,UgzP-VEwFFHkn47VJ2l4AaABAg.ADEL0qLfqP2ADGcav1Lt-r,"@dimcenikolovski6323  ""СЪБОТСКО"" е правилно бе сърбоман! Оти сбориш като Сърбите (на У)?","<УСЕР> ""САБОТСКО"" е правилно бе сарбоман! Оти сбориш като Сарбите (на У)?",negative,negative,positive,correct_to_incorrect,,
+B058,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nB5gPCfAiA,@ГоцеДелчевеБългарин datidbem sve pk spidok tirbesh,<УСЕР> датидбем све пк спидок тирбеш,negative,negative,positive,correct_to_incorrect,,
+B078,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,@vincenzohristov6965 Кои преговори?,<УСЕР> Кои преговори?,neutral,neutral,negative,correct_to_incorrect,,
+C048,Ugwa-NXnKOZrg-zz_LN4AaABAg.9QScJfhmjFT9QXdbK32UmW,"@Nikola-bm3px 
+.... ти знаеш ли, какво е това - ""сарказъм"" ..... ?","<УСЕР>-бм3пкс .... ти знаеш ли, какво е това - ""сарказам"" ..... ?",neutral,neutral,positive,correct_to_incorrect,,

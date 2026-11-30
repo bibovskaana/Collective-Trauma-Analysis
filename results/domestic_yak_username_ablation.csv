@@ -1,0 +1,45 @@
+﻿sample_id,comment_id,variant,input_text,human_label,sentiment_predicted,raw_response
+B071,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9cxXvYkyqrH,original,@michaelcomeback Такви значи са сите преродбеници на северняците?,neutral,positive,"{
+""sentiment"": ""positive""
+}"
+B071,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9cxXvYkyqrH,username_masked,<УСЕР> Такви значи са сите преродбеници на северняците?,neutral,negative,"{
+""sentiment"": ""negative""
+}"
+C058,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,original,@filippetrovski slusaj ubavo,neutral,positive,"{
+  ""sentiment"": ""positive""
+}"
+C058,UgyFUwwWEfQj6k3SAM14AaABAg.A3ti46HvpUaA3u8O-G46NH,username_masked,<УСЕР> slusaj ubavo,neutral,positive,"{
+  ""sentiment"": ""positive""
+}"
+C051,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nBW40-QD18,original,"@ГоцеДелчевеБългарин tigiebam pretzite
+Mongolite",negative,negative,"{
+  ""sentiment"": ""negative""
+}"
+C051,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nBW40-QD18,username_masked,"<УСЕР> tigiebam pretzite
+Mongolite",negative,positive,"{
+  ""sentiment"": ""positive""
+}"
+B050,UgzP-VEwFFHkn47VJ2l4AaABAg.ADEL0qLfqP2ADGcav1Lt-r,original,"@dimcenikolovski6323  ""СЪБОТСКО"" е правилно бе сърбоман! Оти сбориш като Сърбите (на У)?",negative,negative,"{
+  ""sentiment"": ""negative""
+}"
+B050,UgzP-VEwFFHkn47VJ2l4AaABAg.ADEL0qLfqP2ADGcav1Lt-r,username_masked,"<УСЕР>  ""СЪБОТСКО"" е правилно бе сърбоман! Оти сбориш като Сърбите (на У)?",negative,positive,"{
+""sentiment"": ""positive""
+}"
+B058,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nB5gPCfAiA,original,@ГоцеДелчевеБългарин datidbem sve pk spidok tirbesh,negative,negative,"{
+  ""sentiment"": ""negative""
+}"
+B058,UgxHsbkWTeMJ-wF1ha54AaABAg.9cxPNd-CwDc9nB5gPCfAiA,username_masked,<УСЕР> datidbem sve pk spidok tirbesh,negative,negative,"{
+  ""sentiment"": ""negative""
+}"
+B078,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,original,@vincenzohristov6965 Кои преговори?,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}"
+B078,UgxDNEF0v6uKO42HHUN4AaABAg.9ccD_9Paa7g9ccKEewBv96,username_masked,<УСЕР> Кои преговори?,neutral,negative,"{
+""sentiment"": ""negative""
+}"
+C048,Ugwa-NXnKOZrg-zz_LN4AaABAg.9QScJfhmjFT9QXdbK32UmW,original,"@Nikola-bm3px 
+.... ти знаеш ли, какво е това - ""сарказъм"" ..... ?",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}"
+C048,Ugwa-NXnKOZrg-zz_LN4AaABAg.9QScJfhmjFT9QXdbK32UmW,username_masked,"<УСЕР> 
+.... ти знаеш ли, какво е това - ""сарказъм"" ..... ?",neutral,negative,"{""sentiment"": ""negative""}"
